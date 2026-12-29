@@ -1,5 +1,4 @@
-This is what i made
-
+Hi i'm Darrell im a 1000x engineer and i'm open for SWE, FDE internship roles :)
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://vibe-check-self.vercel.app/api/card?provider=all&amp;theme=dark&amp;metrics=sessions%2Ctokens%2Ccost&amp;accent=mono&amp;animation=shimmer&amp;border=none">
